@@ -56,13 +56,6 @@ Sona is a browser‑based, AI‑powered code workspace for real GitHub repos. Yo
 
 ---
 
-### 🗣️ Speakly — AI Speech Practice
-
-**Repo:** [meetbatra/speakly](https://github.com/meetbatra/speakly) · **Live:** [speakly-two.vercel.app](https://speakly-two.vercel.app)  
-Speakly helps users write, practice, and refine speeches with real‑time pronunciation feedback. It uses **Gemini** to draft and refine content, **Azure Speech Services** to analyze delivery, and **Murf AI** to generate natural voiceovers so users can hear a polished version of their speech.
-
----
-
 ### 🤖 Interview Buddy — Mock Interview Agent
 
 **Repo:** [meetbatra/interview-buddy](https://github.com/meetbatra/interview-buddy) · **Live:** [interviewbuddy-seven.vercel.app](https://interviewbuddy-seven.vercel.app)  
