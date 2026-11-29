@@ -80,7 +80,7 @@
       <h3 align="center">Sona</h3>
       <p align="center">
         <a href="https://github.com/meetbatra/sona"><b>GitHub Repo</b></a> • 
-        <a href="https://sona.codes"><b>Live Site</b></a>
+        <a href="https://sona-coral.vercel.app"><b>Live Site</b></a>
       </p>
       <p>A browser-based, AI-powered code workspace that connects directly to real GitHub repositories. Spin up projects from natural language prompts, work with autonomous agents that scaffold code, and edit in real time.</p>
       <p>
